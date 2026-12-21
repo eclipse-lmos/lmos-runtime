@@ -13,7 +13,7 @@ javaPlatform {
 }
 
 dependencies {
-    val springBootVersion = "4.2.0"
+    val springBootVersion = "4.2.1"
     val ktorVersion = "3.6.3"
     val kotlinxVersion = "1.13.0"
     val lmosRouterVersion = "0.29.0"
